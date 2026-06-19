@@ -22,7 +22,7 @@
     "@connectrpc/connect": "^1.4.0",
     "@connectrpc/connect-web": "^1.4.0",
     "@connectrpc/protoc-gen-connect-es": "^1.4.0",
-    "@grpc/grpc-js": "^1.10.3",
+    "@grpc/grpc-js": "^1.10.12",
     "@protobuf-ts/grpcweb-transport": "^2.9.4",
     "@protobuf-ts/plugin": "^2.9.4",
     "alertifyjs": "^1.13.1",
